@@ -1,0 +1,40 @@
+# 全局配置文件
+# 敏感信息（密码、Token）统一放 .env，此处不写任何密钥
+
+database:
+  # SQLite 文件路径（相对于项目根目录）
+  path: data/prices.db
+
+scheduler:
+  # 默认抓取间隔（分钟）
+  interval_minutes: 60
+  # 启动时是否立即执行一次抓取
+  run_on_startup: true
+
+notifier:
+  email:
+    enabled: false
+    smtp_host: smtp.gmail.com
+    smtp_port: 587
+    # 发件人地址，从 .env 读取 EMAIL_SENDER
+    sender: ""
+    # 收件人列表
+    recipients: []
+  webhook:
+    enabled: false
+    # 支持类型: dingtalk | wecom | telegram
+    type: dingtalk
+    # Webhook URL 从 .env 读取 WEBHOOK_URL
+
+crawler:
+  # 单次请求超时（秒）
+  timeout: 30
+  # 最大重试次数
+  max_retries: 3
+  # 指数退避基数（秒），每次重试等待 backoff * 2^n 秒
+  retry_backoff: 2
+  # 是否启用代理
+  use_proxy: false
+
+logging:
+  level: INFO

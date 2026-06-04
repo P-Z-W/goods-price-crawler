@@ -1,0 +1,32 @@
+# 核心爬虫
+playwright==1.60.0
+httpx==0.28.1
+beautifulsoup4==4.14.3
+lxml==6.1.1
+
+# 数据存储
+sqlalchemy==2.0.30
+aiosqlite==0.20.0
+
+# 配置与环境
+pydantic==2.13.4
+pydantic-settings==2.14.1
+python-dotenv==1.2.2
+pyyaml==6.0.3
+
+# 调度
+apscheduler==3.11.2
+
+# 日志
+loguru==0.7.3
+
+# 分析与可视化
+matplotlib==3.10.9
+
+# Web 面板
+streamlit>=1.35.0
+plotly>=5.22.0
+
+# 开发与测试
+pytest==9.0.3
+pytest-asyncio==0.23.7
